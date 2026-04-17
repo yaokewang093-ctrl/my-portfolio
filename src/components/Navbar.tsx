@@ -24,12 +24,12 @@ export default function Navbar({ activeTab, setActiveTab }: NavbarProps) {
           O
         </div>
         
-        <div className="hidden md:flex items-center gap-8">
+        <div className="flex items-center gap-4 md:gap-8">
           {tabs.map((tab) => (
             <button
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
-              className={`font-bold text-sm transition-colors hover:text-pink-500 ${
+              className={`font-bold text-xs md:text-sm transition-colors hover:text-pink-500 ${
                 activeTab === tab.id ? "text-pink-500" : "text-black"
               }`}
             >
