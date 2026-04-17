@@ -9,7 +9,7 @@ const projects = [
     prompt: "点击听我的业余作品"
   },
   { 
-    title: "舌尖上的故事", 
+    title: "厨艺展示", 
     category: "美食", 
     color: "bg-[#4A90E2]",
     prompt: "左右滑动查看美食",
